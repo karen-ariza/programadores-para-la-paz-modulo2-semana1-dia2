@@ -1,8 +1,8 @@
 Reflexión sobre comunicación digital y fetch – Módulo 2 Semana 1 Día 2
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: karen Ariza
+Fecha: 26/06/2026
+Nombre de la rama: karen_ariza
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +18,9 @@ En tu respuesta menciona al menos dos de estas ideas:
 - prevención de desinformación
 - cultura de paz
 
-Respuesta:
+Respuesta: Una plataforma comunitaria necesita consultar información del servidor para que los usuarios 
+tengan acceso a datos actualizados y confiables. También debe permitir enviar propuestas para que todas 
+las personas puedan expresar sus ideas y participar en las decisiones de la comunidad. La comunicación 
+clara facilita que la información sea comprendida por todos. La recepción de propuestas fortalece la 
+participación ciudadana y promueve el trabajo en equipo. Esto contribuye a generar confianza comunitaria 
+y favorece una cultura de paz basada en el respeto y la colaboración.
